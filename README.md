@@ -1,52 +1,89 @@
- # Trafe GO - Sistema de Gestão de Frotas
+<div align="center">
 
-![React Native](https://img.shields.io/badge/React_Native-0.72.6-blue)
-![Expo](https://img.shields.io/badge/Expo-49.0.15-black)
-![Firebase](https://img.shields.io/badge/Firebase-10.7.0-orange)
-![TypeScript](https://img.shields.io/badge/TypeScript-6.0.3-blue)
+#  TrafeGO
 
+### Sistema de Gestão Operacional para Transportadora de Eletrodomésticos
 
----
-  <div align="center">
-  <img width="40%" alt="image" src="https://github.com/user-attachments/assets/06126eb4-e11f-4c01-b9b1-b1955a0fa44a" />
+[![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
+[![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+
+**Trabalho de Conclusão de Curso — Curso Técnico em Informática Integrado ao Ensino Médio**
+**Instituto Federal do Paraná — Campus Pinhais | 2026**
+
 </div>
 
+---
 
-### 1. IDENTIFICAÇÃO - 
-Projeto analisado com codacy
+##  Sobre o Projeto
 
-O **Trafe Go** é um sistema destinado a uma empresa de logística que apresenta limitações em relação ao atual processo administrativo. 
+O **TrafeGO** é um sistema multiplataforma desenvolvido para auxiliar a gestão de operações, dados e documentos de uma transportadora de eletrodomésticos. O projeto nasceu da observação de que muitas transportadoras ainda operam de forma descentralizada, enfrentando dificuldades na administração de notas fiscais, armazenamento de documentos, controle de despesas e comunicação entre motoristas e equipe administrativa.
 
-### 2. Objetivo -
+###  Objetivo
 
-O foco central é o desenvolvimento de um software multiplataforma, voltado à gestão operacional de frotas para uma transportadora de eletrodomésticos, e seu controle de pequenos gastos. O sistema se restringe à integração de funcionalidades de controle de despesas, gerenciamento de notas fiscais e cálculo de frete automático, no qual é realizado por meio de validações por imagem, comunicação via chat em tempo real e controle de acesso de acordo com o cargo do funcionário
+Centralizar as informações e facilitar o fluxo logístico, integrando funcionalidades de:
 
-## 3. Organização da Equipe - 
-
-| Integrante | Responsabilidades |
-|------|-------------------|
-| **Guilherme Neves** | Desenvolvimento de funcionalidades, implementação da interface do usuário, estilização do projeto, integração com Firebase, criação das telas principais (Notas, Despesas, Devolução, Placas) |
-| **Diego Vinicius** | Integração do projeto com o banco de dados, desenvolvimento da pesquisa de campo, criação de funcionalidades do sistema, documentação técnica |
-| **Gabriel Pinheiro** | Desenvolvimento da estrutura do banco de dados, auxílio na pesquisa de campo, desenvolvimento do artigo acadêmico, documentação do projeto |
+-  Registro de notas fiscais com anexo de imagens
+-  Controle de despesas dos motoristas
+-  Gerenciamento de veículos e frotas
+-  Fluxo de aprovação de documentos
+-  Controle de acesso por perfil (administrador / motorista)
 
 ---
 
-### 4.  Data de Criação do Projeto - 
+##  Autores
 
-| Marco | Data |
-|-------|------|
-| **Início do Projeto** | Março de 2026 |
-| **Início do Desenvolvimento** | Abril de 2026 |
-| **MVP (Mínimo Produto Viável)** | Maio de 2026 |
-| **Testes e Validação** | Junho / Julho de 2026 |
-| **Resolução de bugs e Possíveis alterações** | Agosto / Outubro de 2026 |
-| **Entrega Final** | Novembro de 2026 |
+| Nome | Turma |
+|------|-------|
+| Diego Vinicius Pinheiro Lima | INFO4 |
+| Gabriel Pinheiro Scheuer | INFO4 |
+| Guilherme Tetar da Cruz Neves | INFO4 |
+
+**Orientador:** Prof. Gabriel Vinicius Canzi Candido
+**Instituição:** Instituto Federal do Paraná — Campus Pinhais
 
 ---
 
-## 5. Documentação do Projeto -
-- [Guia de estilos](./Guia%20de%20estilos.pdf)
-- [Requisitos do Sistema](./Requisitos%20do%20Sistema.pdf)
-- [ Pré-Projeto](./Pr%C3%A9-Projeto.pdf)
-- [Protótipo Navegavel](https://www.figma.com/make/5rIs4jvYUe5VYV3RgTDckQ/Naveg%C3%A1vel-App-Prototype?fullscreen=1)
+## 🛠️ Tecnologias Utilizadas
 
+### Front-end
+- **React Native** com **Expo** — desenvolvimento multiplataforma (Android/iOS)
+- **TypeScript** e **JavaScript**
+
+### Back-end
+- **Firebase Firestore** — banco de dados NoSQL em tempo real
+- **Firebase Authentication** — autenticação e controle de acesso
+
+### Qualidade de Código
+- **Codacy** — análise estática de qualidade
+
+---
+
+##  Documentação
+
+Os documentos oficiais do projeto estão disponíveis na pasta [`docs/`](./docs/):
+
+| Documento | Descrição | Link |
+|-----------|-----------|------|
+|  **TCC Completo** | Monografia completa do Trabalho de Conclusão de Curso | [TCC-TrafeGo.pdf](./docs/TCC-TrafeGo.pdf) |
+|  **Avaliação de Qualidade (Codacy)** | Relatório de análise estática de qualidade do código | [Avaliação-Codacy.pdf](./docs/Avaliação-Codacy.docx.pdf) |
+
+
+
+---
+
+## 📈 Qualidade do Código — Codacy
+
+O projeto foi avaliado com a ferramenta **Codacy** (branch `avaliação_qualidade`), pois não possui testes automatizados. Resumo dos resultados:
+
+| Métrica | Resultado |
+|---------|-----------|
+| **Nota geral** |  **B** |
+| Total de problemas | 171 |
+|  Problemas de segurança | 12 |
+|  Erros ou bugs | 143 |
+|  Estilo / manutenibilidade | 16 |
+| Duplicação de código | 43% |
+| Cobertura de testes | 0% |
