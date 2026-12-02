@@ -81,7 +81,7 @@ Demonstra o caminho que um documento percorre desde o cadastro inicial até a ap
 ### 🧭 Diagrama de Navegação
 Mostra o fluxo de telas do aplicativo e como os menus se adaptam de acordo com o perfil de acesso do usuário logado.
 <div align="center">
-  <img src="./Fluxogramanavegação.jpg" alt="Diagrama de Navegação" width="600"/>
+  <img src="./Fluxograma.jpg" alt="Diagrama de Navegação" width="600"/>
 </div>
 
 ---
