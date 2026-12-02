@@ -1,6 +1,6 @@
 <div align="center">
 
-#  TrafeGO
+# 🚚 TrafeGO
 
 ### Sistema de Gestão Operacional para Transportadora de Eletrodomésticos
 
@@ -17,23 +17,23 @@
 
 ---
 
-##  Sobre o Projeto
+## 📋 Sobre o Projeto
 
 O **TrafeGO** é um sistema multiplataforma desenvolvido para auxiliar a gestão de operações, dados e documentos de uma transportadora de eletrodomésticos. O projeto nasceu da observação de que muitas transportadoras ainda operam de forma descentralizada, enfrentando dificuldades na administração de notas fiscais, armazenamento de documentos, controle de despesas e comunicação entre motoristas e equipe administrativa.
 
-###  Objetivo
+### 🎯 Objetivo
 
 Centralizar as informações e facilitar o fluxo logístico, integrando funcionalidades de:
 
--  Registro de notas fiscais com anexo de imagens
--  Controle de despesas dos motoristas
--  Gerenciamento de veículos e frotas
--  Fluxo de aprovação de documentos
--  Controle de acesso por perfil (administrador / motorista)
+- 📄 Registro de notas fiscais com anexo de imagens
+- 💰 Controle de despesas dos motoristas
+- 🚛 Gerenciamento de veículos e frotas
+- ✅ Fluxo de aprovação de documentos
+- 🔐 Controle de acesso por perfil (administrador / motorista)
 
 ---
 
-##  Autores
+## 👥 Autores
 
 | Nome | Turma |
 |------|-------|
@@ -61,16 +61,19 @@ Centralizar as informações e facilitar o fluxo logístico, integrando funciona
 
 ---
 
-##  Documentação
+## 📚 Documentação
 
-Os documentos oficiais do projeto estão disponíveis na pasta [`docs/`](./docs/):
+Os documentos oficiais do projeto estão disponíveis na raiz deste repositório:
 
 | Documento | Descrição | Link |
 |-----------|-----------|------|
-|  **TCC Completo** | Monografia completa do Trabalho de Conclusão de Curso | [TCC-TrafeGo.pdf](./docs/TCC-TrafeGo.pdf) |
-|  **Avaliação de Qualidade (Codacy)** | Relatório de análise estática de qualidade do código | [Avaliação-Codacy.pdf](./docs/Avaliação-Codacy.docx.pdf) |
+| 📘 **TCC Completo** | Monografia completa do Trabalho de Conclusão de Curso | [TCC-TrafeGo.pdf](./TCC-TrafeGo.pdf) |
+| 📊 **Avaliação de Qualidade (Codacy)** | Relatório de análise estática de qualidade do código | [Avaliação-Codacy.docx.pdf](./Avaliação-Codacy.docx.pdf) |
+| 📐 **Projeto de Aplicação** | Documento de projeto e arquitetura da aplicação | [ProjetoAplicaçãoTCC.pdf](./ProjetoAplicaçãoTCC.pdf) |
+| 🎨 **Guia de Estilos** | Diretrizes visuais e de interface do sistema | [Guia de estilos.pdf](./Guia%20de%20estilos.pdf) |
+| 📋 **Requisitos do Sistema** | Levantamento de requisitos funcionais e não funcionais | [Requisitos do Sistema.pdf](./Requisitos%20do%20Sistema.pdf) |
 
-
+> 💡 **Dica:** Para visualizar os PDFs diretamente no GitHub, basta clicar nos links acima. O GitHub renderiza PDFs nativamente no navegador.
 
 ---
 
@@ -80,10 +83,16 @@ O projeto foi avaliado com a ferramenta **Codacy** (branch `avaliação_qualidad
 
 | Métrica | Resultado |
 |---------|-----------|
-| **Nota geral** |  **B** |
+| **Nota geral** | 🟡 **B** |
 | Total de problemas | 171 |
-|  Problemas de segurança | 12 |
-|  Erros ou bugs | 143 |
-|  Estilo / manutenibilidade | 16 |
+| 🔴 Problemas de segurança | 12 |
+| 🟠 Erros ou bugs | 143 |
+| 🔵 Estilo / manutenibilidade | 16 |
 | Duplicação de código | 43% |
 | Cobertura de testes | 0% |
+
+📄 **Relatório completo:** [Avaliação de Qualidade — Codacy](./Avaliação-Codacy.docx.pdf)
+
+---
+
+
