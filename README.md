@@ -69,19 +69,19 @@ Abaixo estão os principais diagramas que modelam o funcionamento e as regras do
 Representa as interações entre os diferentes perfis de usuários (Usuário, Funcionário, Motorista, Gerente e Super ADM) e as funcionalidades do sistema.
 <div align="center">
   
-  <img src="./Diagrama Caso de Uso.png" alt="Diagrama de Casos de Uso" width="400"/>
+  <img src="./Diagrama Caso de Uso.jpeg" alt="Diagrama de Casos de Uso" width="400"/>
 </div>
 
 ### ✅ Fluxo de Aprovação de Documentos
 Demonstra o caminho que um documento percorre desde o cadastro inicial até a aprovação final, incluindo o tratamento de devoluções e rejeições.
 <div align="center">
-  <img src="./diagrama-aprovacao.png" alt="Fluxo de Aprovação de Documentos" width="500"/>
+  <img src="./Fluxograma aprovação e processamento de documentos.jpg" alt="Fluxo de Aprovação de Documentos" width="500"/>
 </div>
 
 ### 🧭 Diagrama de Navegação
 Mostra o fluxo de telas do aplicativo e como os menus se adaptam de acordo com o perfil de acesso do usuário logado.
 <div align="center">
-  <img src="./diagrama-navegacao.png" alt="Diagrama de Navegação" width="600"/>
+  <img src="./Fluxogramanavegação.jpg" alt="Diagrama de Navegação" width="600"/>
 </div>
 
 ---
